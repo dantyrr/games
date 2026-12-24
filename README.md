@@ -1,6 +1,6 @@
 # Dan's Games
 
-## ▶ [Play them all here: dantyrr.github.io/As-free-games](https://dantyrr.github.io/As-free-games/)
+## ▶ [Play them all here: dantyrr.github.io/games](https://dantyrr.github.io/games/)
 
 One page with every game on it. Tap a box to play. No ads and nothing to buy with real money.
 
