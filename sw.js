@@ -1,7 +1,7 @@
 // Keeps a copy of this page so it opens without internet. Online, it always uses the newest version.
-const CACHE = 'dans-games';
+const CACHE = 'ad-free-games';
 self.addEventListener('install', () => self.skipWaiting());
-self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim().then(() => caches.open(CACHE)).then((c) => c.addAll(['./', 'style.css']))));
+self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim().then(() => caches.delete('dans-games')).then(() => caches.open(CACHE)).then((c) => c.addAll(['./', 'style.css']))));
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET' || !e.request.url.startsWith(self.registration.scope)) return;
   e.respondWith(fetch(e.request).then((r) => {

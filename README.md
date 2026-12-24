@@ -1,8 +1,8 @@
-# Dan's Games
+# Ad-Free Games
 
 ## ▶ [Play them all here: dantyrr.github.io/games](https://dantyrr.github.io/games/)
 
-One page with every game on it. Tap a box to play. No ads and nothing to buy with real money.
+One page with every game on it. Tap a box to play. Nothing to buy with real money.
 
 | | Game | Players | Play | Code |
 | --- | --- | --- | --- | --- |

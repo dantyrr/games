@@ -1,7 +1,7 @@
 {
-  "name": "Dan's Games",
+  "name": "Ad-Free Games",
   "short_name": "Games",
-  "description": "All of Dan's games in one place.",
+  "description": "Games with no ads, all in one place.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#ffc93c",

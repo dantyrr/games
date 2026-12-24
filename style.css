@@ -19,7 +19,7 @@ body {
 h1, h2 { font-family: "Bagel Fat One", Nunito, system-ui, sans-serif; font-weight: 400; text-wrap: balance; }
 
 header { padding: 0 var(--edge); display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 14px 24px; }
-h1 { font-size: clamp(3rem, 1.6rem + 6.6vw, 6rem); line-height: .95; letter-spacing: -.01em; }
+h1 { font-size: clamp(2.6rem, 1.5rem + 5.6vw, 5.6rem); line-height: .95; letter-spacing: -.01em; }
 
 fieldset { border: 0; padding: 0; display: flex; gap: 8px; }
 legend { padding: 0 0 6px; color: var(--soft); }
