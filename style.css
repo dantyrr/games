@@ -1,0 +1,56 @@
+@font-face { font-family: "Bagel Fat One"; src: url(art/bagel-fat-one.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Nunito"; src: url(art/nunito.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+
+:root {
+  color-scheme: light dark;
+  --page: #ffc93c; --ink: #1b2145; --soft: #4b3f1f; --box: #fff; --side: #d99a0b; --chip: #ffdf8a;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --page: #1b2145; --ink: #ffd766; --soft: #c9cdea; --box: #fff; --side: #0c1029; --chip: #2d3566; }
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { background: var(--page); -webkit-text-size-adjust: 100%; }
+body {
+  --gap: clamp(14px, 2.6vw, 30px); --edge: max(16px, env(safe-area-inset-left), (100vw - 1180px) / 2);
+  color: var(--ink); font: 700 clamp(.875rem, .8rem + .3vw, 1rem)/1.35 Nunito, system-ui, sans-serif;
+  padding: max(20px, env(safe-area-inset-top)) 0 max(28px, env(safe-area-inset-bottom)); overflow-x: hidden;
+}
+h1, h2 { font-family: "Bagel Fat One", Nunito, system-ui, sans-serif; font-weight: 400; text-wrap: balance; }
+
+header { padding: 0 var(--edge); display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 14px 24px; }
+h1 { font-size: clamp(3rem, 1.6rem + 6.6vw, 6rem); line-height: .95; letter-spacing: -.01em; }
+
+fieldset { border: 0; padding: 0; display: flex; gap: 8px; }
+legend { padding: 0 0 6px; color: var(--soft); }
+label { position: relative; cursor: pointer; }
+input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+label span { display: grid; place-items: center; min-height: 44px; padding: 0 16px; border-radius: 22px; background: var(--chip); white-space: nowrap; }
+input:checked + span { background: var(--ink); color: var(--page); }
+input:focus-visible + span, a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+/* The very long dog: head, as much sweater as the screen needs, tail. */
+.dog { --h: clamp(104px, 13vw, 172px); display: flex; height: var(--h); margin: calc(var(--h) * -.04) 0 calc(var(--h) * -.04); filter: drop-shadow(0 calc(var(--h) * .06) calc(var(--h) * .04) rgb(60 30 0 / .35)); }
+.dog i { background: url(art/dog-sweater.webp) 0 0 / auto 100% round; flex: 1; }
+.dog i:first-child { background: url(art/dog-head.webp) 100% 0 / auto 100% no-repeat; flex: 0 0 calc(var(--h) * .9455); margin-right: -.5px; }
+.dog i:last-child { background: url(art/dog-tail.webp) 0 0 / auto 100% no-repeat; flex: 0 0 calc(var(--h) * 1.3455); margin-left: -.5px; }
+
+main { padding: 0 var(--edge); }
+ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(var(--gap) * 1.6) var(--gap); }
+@media (min-width: 700px) { ul { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+li a { display: block; color: inherit; text-decoration: none; border-radius: 20px; -webkit-tap-highlight-color: transparent; }
+li img {
+  display: block; width: 100%; height: auto; border: clamp(4px, .6vw, 7px) solid var(--box); border-radius: clamp(16px, 2vw, 24px);
+  background: var(--box); box-shadow: 0 clamp(6px, .8vw, 10px) 0 var(--side); transition: transform .16s, box-shadow .16s;
+}
+h2 { font-size: clamp(1.15rem, 1rem + .7vw, 1.5rem); line-height: 1.1; margin: clamp(16px, 2vw, 22px) 0 4px; }
+li p { color: var(--soft); }
+li b { display: block; margin-top: 6px; }
+@media (hover: hover) { li a:hover img { transform: translateY(-5px); box-shadow: 0 calc(clamp(6px, .8vw, 10px) + 5px) 0 var(--side); } }
+li a:active img { transform: translateY(5px); box-shadow: 0 2px 0 var(--side); }
+@media (prefers-reduced-motion: reduce) { li img { transition: none; } }
+
+body:has(#one:checked) li:not([data-players~="1"]), body:has(#two:checked) li:not([data-players~="2"]) { display: none; }
+
+footer { padding: 44px var(--edge) 0; color: var(--soft); }
+footer a { color: inherit; display: inline-block; padding: 12px 0; }

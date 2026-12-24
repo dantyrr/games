@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dan's Games</title>
+<meta name="description" content="All of Dan's games in one place. Tap a box to play. No ads, nothing to buy.">
+<meta name="theme-color" content="#ffc93c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b2145" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Dan's Games">
+<meta property="og:description" content="Tap a box to play. No ads, nothing to buy.">
+<meta property="og:image" content="https://dantyrr.github.io/As-free-games/art/share.jpg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="art/icon-192.png">
+<link rel="apple-touch-icon" href="art/icon-192.png">
+<link rel="preload" href="art/bagel-fat-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Dan's Games</h1>
+  <fieldset>
+    <legend>Who's playing?</legend>
+    <label><input type="radio" name="who" id="all" checked><span>All games</span></label>
+    <label><input type="radio" name="who" id="one"><span>1 player</span></label>
+    <label><input type="radio" name="who" id="two"><span>2 players</span></label>
+  </fieldset>
+</header>
+
+<div class="dog" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<main>
+<!-- One <li> per game. data-players is "1", "2" or "1 2". Covers are 640 x 640 pictures in covers/. -->
+<ul>
+  <li data-players="1 2"><a href="https://dantyrr.github.io/penguin-smashup/">
+    <img src="covers/penguin.webp" alt="" width="640" height="640">
+    <h2>Penguin Smash-Up</h2>
+    <p>Aim in secret, launch together. Last penguins on the ice win.</p>
+    <b>1 or 2 players</b></a></li>
+
+  <li data-players="1"><a href="https://dantyrr.github.io/penguin-smashup/snake/">
+    <img src="covers/snake.webp" alt="" width="640" height="640">
+    <h2>Snakes &amp; Acres</h2>
+    <p>Loop out, grab land and get home before someone bites your tail.</p>
+    <b>1 player</b></a></li>
+
+  <li data-players="2"><a href="https://dantyrr.github.io/long-dogs-hate-baths/">
+    <img src="covers/dogs.webp" alt="" width="640" height="640">
+    <h2>Long Dogs Hate Baths</h2>
+    <p>Hide your dogs in the leaves, then find the ones next door.</p>
+    <b>2 players, pass the phone</b></a></li>
+
+  <li data-players="1 2"><a href="https://dantyrr.github.io/big-silly-run/">
+    <img src="covers/run.webp" alt="" width="640" height="640">
+    <h2>Big Silly Run</h2>
+    <p>Run, pick your gates and grow into something very, very silly.</p>
+    <b>1 or 2 players</b></a></li>
+
+  <li data-players="1 2"><a href="https://dantyrr.github.io/castle-kaboom/">
+    <img src="covers/castle.webp" alt="" width="640" height="640">
+    <h2>Castle Kaboom</h2>
+    <p>Pull back, aim and knock down the other castle.</p>
+    <b>1 or 2 players</b></a></li>
+
+  <li data-players="1"><a href="https://dantyrr.github.io/captain-boom/">
+    <img src="covers/captain.webp" alt="" width="640" height="640">
+    <h2>Captain Boom</h2>
+    <p>Grow a pirate crew and send the Skeleton King packing.</p>
+    <b>1 player</b></a></li>
+
+  <li data-players="1"><a href="https://dantyrr.github.io/Ad-free-Custom-Sudoku-App-for-Iphone/">
+    <img src="covers/sudoku.webp" alt="" width="640" height="640">
+    <h2>Sudoku</h2>
+    <p>Five levels, from Easy to Extreme. Finish a row for a surprise.</p>
+    <b>1 player</b></a></li>
+
+  <li data-players="1"><a href="https://dantyrr.github.io/ImNotARobot/">
+    <img src="covers/robot.webp" alt="" width="640" height="640">
+    <h2>I'm Not a Robot</h2>
+    <p>Quick little tests to prove you're human. Some want the wrong answer.</p>
+    <b>1 player</b></a></li>
+</ul>
+</main>
+
+<footer>No ads. Nothing to buy with real money. <a href="https://github.com/dantyrr/As-free-games">See the code</a></footer>
+<script>if ('serviceWorker' in navigator && location.hostname === 'dantyrr.github.io') navigator.serviceWorker.register('sw.js');</script>
+</body>
+</html>
