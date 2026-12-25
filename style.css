@@ -38,7 +38,6 @@ input:focus-visible + span, a:focus-visible { outline: 3px solid var(--ink); out
 main { padding: 0 var(--edge); }
 ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(var(--gap) * 1.6) var(--gap); }
 @media (min-width: 700px) { ul { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-@media (min-width: 1000px) { ul { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 li a { display: block; color: inherit; text-decoration: none; border-radius: 20px; -webkit-tap-highlight-color: transparent; }
 li img {
   display: block; width: 100%; height: auto; border: clamp(4px, .6vw, 7px) solid var(--box); border-radius: clamp(16px, 2vw, 24px);

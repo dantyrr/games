@@ -8,6 +8,7 @@ One page with every game on it. Tap a box to play. Nothing to buy with real mone
 | --- | --- | --- | --- | --- |
 | <img src="covers/penguin.webp" width="90" alt=""> | **Penguin Smash-Up** | 1 or 2 | [Play](https://dantyrr.github.io/penguin-smashup/) | [penguin-smashup](https://github.com/dantyrr/penguin-smashup) |
 | <img src="covers/snake.webp" width="90" alt=""> | **Snakes & Acres** | 1 | [Play](https://dantyrr.github.io/penguin-smashup/snake/) | [penguin-smashup/snake](https://github.com/dantyrr/penguin-smashup/tree/main/snake) |
+| <img src="covers/fletch.webp" width="90" alt=""> | **Fletch** | 1 | [Play](https://dantyrr.github.io/fletch/) | [fletch](https://github.com/dantyrr/fletch) |
 | <img src="covers/dogs.webp" width="90" alt=""> | **Long Dogs Hate Baths** | 2 | [Play](https://dantyrr.github.io/long-dogs-hate-baths/) | [long-dogs-hate-baths](https://github.com/dantyrr/long-dogs-hate-baths) |
 | <img src="covers/run.webp" width="90" alt=""> | **Big Silly Run** | 1 or 2 | [Play](https://dantyrr.github.io/big-silly-run/) | [big-silly-run](https://github.com/dantyrr/big-silly-run) |
 | <img src="covers/castle.webp" width="90" alt=""> | **Castle Kaboom** | 1 or 2 | [Play](https://dantyrr.github.io/castle-kaboom/) | [castle-kaboom](https://github.com/dantyrr/castle-kaboom) |
