@@ -29,13 +29,7 @@ label span { display: grid; place-items: center; min-height: 44px; padding: 0 16
 input:checked + span { background: var(--ink); color: var(--page); }
 input:focus-visible + span, a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 
-/* The very long dog: head, as much sweater as the screen needs, tail. */
-.dog { --h: clamp(104px, 13vw, 172px); display: flex; height: var(--h); margin: calc(var(--h) * -.04) 0 calc(var(--h) * -.04); filter: drop-shadow(0 calc(var(--h) * .06) calc(var(--h) * .04) rgb(60 30 0 / .35)); }
-.dog i { background: url(art/dog-sweater.webp) 0 0 / auto 100% round; flex: 1; }
-.dog i:first-child { background: url(art/dog-head.webp) 100% 0 / auto 100% no-repeat; flex: 0 0 calc(var(--h) * .9455); margin-right: -.5px; }
-.dog i:last-child { background: url(art/dog-tail.webp) 0 0 / auto 100% no-repeat; flex: 0 0 calc(var(--h) * 1.3455); margin-left: -.5px; }
-
-main { padding: 0 var(--edge); }
+main { padding: calc(var(--gap) * 1.3) var(--edge) 0; }
 ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(var(--gap) * 1.6) var(--gap); }
 @media (min-width: 700px) { ul { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 li a { display: block; color: inherit; text-decoration: none; border-radius: 20px; -webkit-tap-highlight-color: transparent; }

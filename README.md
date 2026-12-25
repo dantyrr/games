@@ -29,4 +29,4 @@ Each game lives in its own repository. This one only holds the page that links t
 
 ## Fonts
 
-Bagel Fat One and Nunito, both under the SIL Open Font License. The licences are in `art/`. The dog is Noodle from Long Dogs Hate Baths.
+Bagel Fat One and Nunito, both under the SIL Open Font License. The licences are in `art/`.
